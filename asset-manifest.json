@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Inventory-Management-System/static/css/main.78673ce1.css",
+    "main.js": "/Inventory-Management-System/static/js/main.5cd88744.js",
+    "static/js/453.20359781.chunk.js": "/Inventory-Management-System/static/js/453.20359781.chunk.js",
+    "index.html": "/Inventory-Management-System/index.html",
+    "main.78673ce1.css.map": "/Inventory-Management-System/static/css/main.78673ce1.css.map",
+    "main.5cd88744.js.map": "/Inventory-Management-System/static/js/main.5cd88744.js.map",
+    "453.20359781.chunk.js.map": "/Inventory-Management-System/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.78673ce1.css",
+    "static/js/main.5cd88744.js"
+  ]
+}
